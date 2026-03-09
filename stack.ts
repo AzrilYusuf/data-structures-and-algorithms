@@ -26,6 +26,14 @@ class Stack {
   private count: number = 0;
   private storage: string[] = [];
 
+  get size(): number {
+    return this.count;
+  };
+
+  get list(): string[] {
+    return this.storage;
+  };
+
   // Add value at the last of the stack
   public push(value: string): void {
     this.storage[this.count] = value;
@@ -43,14 +51,6 @@ class Stack {
     delete this.storage[this.count];
     return result;
   };
-
-  get size(): number {
-    return this.count;
-  };
-
-  get list(): string[] {
-    return this.storage;
-  }
 
   // Retruns the value at the last of the stack
   public peek(): string {
