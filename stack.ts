@@ -26,12 +26,12 @@ class Stack {
   private count: number = 0;
   private storage: string[] = [];
 
-  get size(): number {
-    return this.count;
+  get values(): string[] {
+    return this.storage;
   };
 
-  get list(): string[] {
-    return this.storage;
+  get size(): number {
+    return this.count;
   };
 
   // Add value at the last of the stack
@@ -65,7 +65,7 @@ myStack.push("Arch");
 myStack.push("Cachy");
 console.log("Initialised Size : " + myStack.size);
 console.log("Peek : " + myStack.peek());
-console.log("List of myStack : " + myStack.list);
+console.log("Values of myStack : " + myStack.values);
 console.log("Pop : " + myStack.pop());
 console.log("Popped Size : " + myStack.size);
 console.log("Peek : " + myStack.peek());
