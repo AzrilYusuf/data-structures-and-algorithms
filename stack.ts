@@ -12,6 +12,8 @@ for (let i: number = 0; i < word.length; i++) {
 };
 
 // console.log('This is the stack : ' + letters);
+// console.log('Popped off : ' + letters.pop());
+// console.log('This is the stack : ' + letters);
 
 // Pop off the stack in reverse order
 for (let i: number = 0; i < word.length; i++) {
@@ -52,7 +54,7 @@ class Stack {
     return result;
   };
 
-  // Retruns the value at the last of the stack
+  // Retruns the value at the last of the stack without deleting
   public peek(): string {
     return this.storage[this.count - 1];
   };
